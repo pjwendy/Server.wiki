@@ -2,10 +2,10 @@ Welcome to the Server wiki!
 
 # Working notes:
 * 23/10/29
-** Following guide found here: https://docs.eqemu.io/server/installation/ground-up-windows-install/
-** Deleted old fork
-** Re-created fork from EQServer/Server : https://github.com/EQEmu/Server
-** Compiled
+* * Following guide found here: https://docs.eqemu.io/server/installation/ground-up-windows-install/
+* * Deleted old fork
+* * Re-created fork from EQServer/Server : https://github.com/EQEmu/Server
+* * Compiled
 
 23/10/30
 Ran cmake-gui to generate solution again with bot code enabled
