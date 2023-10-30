@@ -12,3 +12,4 @@ Welcome to the Server wiki!
   * https://cmake.org/cmake/help/latest/guide/user-interaction/index.html#cmake-gui-tool
   * Documentation on Wiki is out of step with what is shown in the cmake menu
   * Compiled, output in .../build
+  * Looking at the code I see that we have logging for both ClientServer and ServerClient. Thinking that for a first iteration I should enable logging to file and write something that can then query the logs in realtime (something like tail) and then export the events to RabbitMQ. This doesnt require any code change and for this initial investigation of the protocol should be enough
