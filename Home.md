@@ -17,3 +17,6 @@ Welcome to the Server wiki!
     * https://docs.eqemu.io/server/logging-system/logging-system/
     * https://github.com/EQEmu/Server/blob/master/common/eqemu_logsys_log_aliases.h (83,84,85)
   * Logging is handled by a central logging system which today supports file, console, gmsay and discord. Should be possible to add rabbitMq here
+
+* 23/11/26
+  * Installed Ubuntu 22 on 2x NUCs
